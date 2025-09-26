@@ -1,0 +1,21 @@
+﻿@{
+    ViewData["Title"] = "Menú Principal";
+}
+
+<h1>Bienvenido al sistema de Parqueadero</h1>
+<p>Selecciona una opción:</p>
+
+<ul>
+    <li>
+        <a asp-controller="Parqueaderos" asp-action="Index">Gestionar Parqueaderos</a>
+    </li>
+    <li>
+        <a asp-controller="Vehiculos" asp-action="Index">Gestionar Vehículos</a>
+    </li>
+    <li>
+        <a asp-controller="Clientes" asp-action="Index">Gestionar Clientes</a>
+    </li>
+    <li>
+        <a asp-controller="Reservas" asp-action="Index">Gestionar Reservas</a>
+    </li>
+</ul>

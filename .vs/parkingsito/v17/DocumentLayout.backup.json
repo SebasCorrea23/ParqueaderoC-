@@ -1,0 +1,669 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\acer\\source\\repos\\parkingsito\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|c:\\users\\acer\\source\\repos\\parkingsito\\parkingsito\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|solutionrelative:parkingsito\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|c:\\users\\acer\\source\\repos\\parkingsito\\parkingsito\\controllers\\parqueocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|solutionrelative:parkingsito\\controllers\\parqueocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|c:\\users\\acer\\source\\repos\\parkingsito\\parkingsito\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|solutionrelative:parkingsito\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|c:\\users\\acer\\source\\repos\\parkingsito\\parkingsito\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|solutionrelative:parkingsito\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|c:\\users\\acer\\source\\repos\\parkingsito\\parkingsito\\views\\vehiculo\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|solutionrelative:parkingsito\\views\\vehiculo\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|c:\\users\\acer\\source\\repos\\parkingsito\\parkingsito\\views\\user\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|solutionrelative:parkingsito\\views\\user\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|c:\\users\\acer\\source\\repos\\parkingsito\\parkingsito\\views\\reservas\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|solutionrelative:parkingsito\\views\\reservas\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|c:\\users\\acer\\source\\repos\\parkingsito\\parkingsito\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|solutionrelative:parkingsito\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|c:\\users\\acer\\source\\repos\\parkingsito\\parkingsito\\views\\vehiculo\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|solutionrelative:parkingsito\\views\\vehiculo\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|c:\\users\\acer\\source\\repos\\parkingsito\\parkingsito\\views\\vehiculo\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|solutionrelative:parkingsito\\views\\vehiculo\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|c:\\users\\acer\\source\\repos\\parkingsito\\parkingsito\\views\\vehiculo\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|solutionrelative:parkingsito\\views\\vehiculo\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|c:\\users\\acer\\source\\repos\\parkingsito\\parkingsito\\views\\vehiculo\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|solutionrelative:parkingsito\\views\\vehiculo\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|c:\\users\\acer\\source\\repos\\parkingsito\\parkingsito\\views\\user\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|solutionrelative:parkingsito\\views\\user\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|c:\\users\\acer\\source\\repos\\parkingsito\\parkingsito\\views\\user\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|solutionrelative:parkingsito\\views\\user\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|c:\\users\\acer\\source\\repos\\parkingsito\\parkingsito\\views\\user\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|solutionrelative:parkingsito\\views\\user\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|c:\\users\\acer\\source\\repos\\parkingsito\\parkingsito\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|solutionrelative:parkingsito\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|c:\\users\\acer\\source\\repos\\parkingsito\\parkingsito\\models\\reservas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|solutionrelative:parkingsito\\models\\reservas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|c:\\users\\acer\\source\\repos\\parkingsito\\parkingsito\\views\\parqueo\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|solutionrelative:parkingsito\\views\\parqueo\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|c:\\users\\acer\\source\\repos\\parkingsito\\parkingsito\\models\\parqueo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|solutionrelative:parkingsito\\models\\parqueo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|c:\\users\\acer\\source\\repos\\parkingsito\\parkingsito\\views\\tarifario\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|solutionrelative:parkingsito\\views\\tarifario\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|c:\\users\\acer\\source\\repos\\parkingsito\\parkingsito\\views\\tarifario\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|solutionrelative:parkingsito\\views\\tarifario\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|c:\\users\\acer\\source\\repos\\parkingsito\\parkingsito\\views\\tarifario\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|solutionrelative:parkingsito\\views\\tarifario\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|c:\\users\\acer\\source\\repos\\parkingsito\\parkingsito\\views\\tarifario\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|solutionrelative:parkingsito\\views\\tarifario\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|c:\\users\\acer\\source\\repos\\parkingsito\\parkingsito\\views\\tarifario\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|solutionrelative:parkingsito\\views\\tarifario\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|c:\\users\\acer\\source\\repos\\parkingsito\\parkingsito\\views\\reservas\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|solutionrelative:parkingsito\\views\\reservas\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|c:\\users\\acer\\source\\repos\\parkingsito\\parkingsito\\views\\reservas\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|solutionrelative:parkingsito\\views\\reservas\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|c:\\users\\acer\\source\\repos\\parkingsito\\parkingsito\\views\\reservas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|solutionrelative:parkingsito\\views\\reservas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|c:\\users\\acer\\source\\repos\\parkingsito\\parkingsito\\views\\reservas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|solutionrelative:parkingsito\\views\\reservas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|c:\\users\\acer\\source\\repos\\parkingsito\\parkingsito\\views\\parqueo\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|solutionrelative:parkingsito\\views\\parqueo\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|c:\\users\\acer\\source\\repos\\parkingsito\\parkingsito\\views\\parqueo\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|solutionrelative:parkingsito\\views\\parqueo\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|c:\\users\\acer\\source\\repos\\parkingsito\\parkingsito\\views\\parqueo\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|solutionrelative:parkingsito\\views\\parqueo\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|c:\\users\\acer\\source\\repos\\parkingsito\\parkingsito\\views\\parqueo\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|solutionrelative:parkingsito\\views\\parqueo\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|c:\\users\\acer\\source\\repos\\parkingsito\\parkingsito\\controllers\\vehiculocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|solutionrelative:parkingsito\\controllers\\vehiculocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|c:\\users\\acer\\source\\repos\\parkingsito\\parkingsito\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|solutionrelative:parkingsito\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|c:\\users\\acer\\source\\repos\\parkingsito\\parkingsito\\controllers\\tarifariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|solutionrelative:parkingsito\\controllers\\tarifariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|c:\\users\\acer\\source\\repos\\parkingsito\\parkingsito\\controllers\\reservascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|solutionrelative:parkingsito\\controllers\\reservascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|c:\\users\\acer\\source\\repos\\parkingsito\\parkingsito\\models\\vehiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|solutionrelative:parkingsito\\models\\vehiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|c:\\users\\acer\\source\\repos\\parkingsito\\parkingsito\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|solutionrelative:parkingsito\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|c:\\users\\acer\\source\\repos\\parkingsito\\parkingsito\\models\\tarifario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|solutionrelative:parkingsito\\models\\tarifario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|c:\\users\\acer\\source\\repos\\parkingsito\\parkingsito\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{01394B73-DB92-467E-8B5A-7AD39C85F2DD}|parkingsito\\parkingsito.csproj|solutionrelative:parkingsito\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 261,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "parkingsito\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "parkingsito\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T18:11:13.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\Reservas\\Details.cshtml",
+              "RelativeDocumentMoniker": "parkingsito\\Views\\Reservas\\Details.cshtml",
+              "ToolTip": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\Reservas\\Details.cshtml",
+              "RelativeToolTip": "parkingsito\\Views\\Reservas\\Details.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-25T18:39:35.226Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "parkingsito\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "parkingsito\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-25T18:26:23.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\Vehiculo\\Index.cshtml",
+              "RelativeDocumentMoniker": "parkingsito\\Views\\Vehiculo\\Index.cshtml",
+              "ToolTip": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\Vehiculo\\Index.cshtml",
+              "RelativeToolTip": "parkingsito\\Views\\Vehiculo\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-26T03:07:44.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "parkingsito\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "parkingsito\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA1wAEAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T18:04:48.815Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "parqueoController.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Controllers\\parqueoController.cs",
+              "RelativeDocumentMoniker": "parkingsito\\Controllers\\parqueoController.cs",
+              "ToolTip": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Controllers\\parqueoController.cs",
+              "RelativeToolTip": "parkingsito\\Controllers\\parqueoController.cs",
+              "ViewState": "AgIAAJUAAAAAAAAAAAA6wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T18:06:15.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\User\\Details.cshtml",
+              "RelativeDocumentMoniker": "parkingsito\\Views\\User\\Details.cshtml",
+              "ToolTip": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\User\\Details.cshtml",
+              "RelativeToolTip": "parkingsito\\Views\\User\\Details.cshtml",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-26T03:03:45.179Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\User\\Edit.cshtml",
+              "RelativeDocumentMoniker": "parkingsito\\Views\\User\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\User\\Edit.cshtml",
+              "RelativeToolTip": "parkingsito\\Views\\User\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-26T03:03:58.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\Vehiculo\\Edit.cshtml",
+              "RelativeDocumentMoniker": "parkingsito\\Views\\Vehiculo\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\Vehiculo\\Edit.cshtml",
+              "RelativeToolTip": "parkingsito\\Views\\Vehiculo\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-26T03:16:00.35Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Program.cs",
+              "RelativeDocumentMoniker": "parkingsito\\Program.cs",
+              "ToolTip": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Program.cs",
+              "RelativeToolTip": "parkingsito\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T03:39:33.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\Vehiculo\\Create.cshtml",
+              "RelativeDocumentMoniker": "parkingsito\\Views\\Vehiculo\\Create.cshtml",
+              "ToolTip": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\Vehiculo\\Create.cshtml",
+              "RelativeToolTip": "parkingsito\\Views\\Vehiculo\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-26T03:15:32.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\Vehiculo\\Delete.cshtml",
+              "RelativeDocumentMoniker": "parkingsito\\Views\\Vehiculo\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\Vehiculo\\Delete.cshtml",
+              "RelativeToolTip": "parkingsito\\Views\\Vehiculo\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-26T03:15:45.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\Vehiculo\\Details.cshtml",
+              "RelativeDocumentMoniker": "parkingsito\\Views\\Vehiculo\\Details.cshtml",
+              "ToolTip": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\Vehiculo\\Details.cshtml",
+              "RelativeToolTip": "parkingsito\\Views\\Vehiculo\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-26T03:16:13.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\User\\Delete.cshtml",
+              "RelativeDocumentMoniker": "parkingsito\\Views\\User\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\User\\Delete.cshtml",
+              "RelativeToolTip": "parkingsito\\Views\\User\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-26T03:03:30.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\User\\Create.cshtml",
+              "RelativeDocumentMoniker": "parkingsito\\Views\\User\\Create.cshtml",
+              "ToolTip": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\User\\Create.cshtml",
+              "RelativeToolTip": "parkingsito\\Views\\User\\Create.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAAAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-26T03:02:37.107Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\User\\Index.cshtml",
+              "RelativeDocumentMoniker": "parkingsito\\Views\\User\\Index.cshtml",
+              "ToolTip": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\User\\Index.cshtml",
+              "RelativeToolTip": "parkingsito\\Views\\User\\Index.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-26T03:01:10.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\Tarifario\\Index.cshtml",
+              "RelativeDocumentMoniker": "parkingsito\\Views\\Tarifario\\Index.cshtml",
+              "ToolTip": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\Tarifario\\Index.cshtml",
+              "RelativeToolTip": "parkingsito\\Views\\Tarifario\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-25T18:51:38.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\Reservas\\Edit.cshtml",
+              "RelativeDocumentMoniker": "parkingsito\\Views\\Reservas\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\Reservas\\Edit.cshtml",
+              "RelativeToolTip": "parkingsito\\Views\\Reservas\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-25T18:40:18.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\Reservas\\Delete.cshtml",
+              "RelativeDocumentMoniker": "parkingsito\\Views\\Reservas\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\Reservas\\Delete.cshtml",
+              "RelativeToolTip": "parkingsito\\Views\\Reservas\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-25T18:38:51.095Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "parqueo.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Models\\parqueo.cs",
+              "RelativeDocumentMoniker": "parkingsito\\Models\\parqueo.cs",
+              "ToolTip": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Models\\parqueo.cs",
+              "RelativeToolTip": "parkingsito\\Models\\parqueo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T17:54:48.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\Parqueo\\Index.cshtml",
+              "RelativeDocumentMoniker": "parkingsito\\Views\\Parqueo\\Index.cshtml",
+              "ToolTip": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\Parqueo\\Index.cshtml",
+              "RelativeToolTip": "parkingsito\\Views\\Parqueo\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-25T18:33:57.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Reservas.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Models\\Reservas.cs",
+              "RelativeDocumentMoniker": "parkingsito\\Models\\Reservas.cs",
+              "ToolTip": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Models\\Reservas.cs",
+              "RelativeToolTip": "parkingsito\\Models\\Reservas.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA5wAkAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T18:02:23.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\Tarifario\\Create.cshtml",
+              "RelativeDocumentMoniker": "parkingsito\\Views\\Tarifario\\Create.cshtml",
+              "ToolTip": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\Tarifario\\Create.cshtml",
+              "RelativeToolTip": "parkingsito\\Views\\Tarifario\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-25T18:52:27.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\Tarifario\\Delete.cshtml",
+              "RelativeDocumentMoniker": "parkingsito\\Views\\Tarifario\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\Tarifario\\Delete.cshtml",
+              "RelativeToolTip": "parkingsito\\Views\\Tarifario\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-25T18:53:31.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\Tarifario\\Edit.cshtml",
+              "RelativeDocumentMoniker": "parkingsito\\Views\\Tarifario\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\Tarifario\\Edit.cshtml",
+              "RelativeToolTip": "parkingsito\\Views\\Tarifario\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-25T18:55:15.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\Tarifario\\Details.cshtml",
+              "RelativeDocumentMoniker": "parkingsito\\Views\\Tarifario\\Details.cshtml",
+              "ToolTip": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\Tarifario\\Details.cshtml",
+              "RelativeToolTip": "parkingsito\\Views\\Tarifario\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-25T18:54:18.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\Reservas\\Create.cshtml",
+              "RelativeDocumentMoniker": "parkingsito\\Views\\Reservas\\Create.cshtml",
+              "ToolTip": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\Reservas\\Create.cshtml",
+              "RelativeToolTip": "parkingsito\\Views\\Reservas\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-25T18:37:35.344Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\Reservas\\Index.cshtml",
+              "RelativeDocumentMoniker": "parkingsito\\Views\\Reservas\\Index.cshtml",
+              "ToolTip": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\Reservas\\Index.cshtml",
+              "RelativeToolTip": "parkingsito\\Views\\Reservas\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-25T18:36:32.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\Parqueo\\Edit.cshtml",
+              "RelativeDocumentMoniker": "parkingsito\\Views\\Parqueo\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\Parqueo\\Edit.cshtml",
+              "RelativeToolTip": "parkingsito\\Views\\Parqueo\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-25T18:33:14.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\Parqueo\\Details.cshtml",
+              "RelativeDocumentMoniker": "parkingsito\\Views\\Parqueo\\Details.cshtml",
+              "ToolTip": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\Parqueo\\Details.cshtml",
+              "RelativeToolTip": "parkingsito\\Views\\Parqueo\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-25T18:32:10.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\Parqueo\\Delete.cshtml",
+              "RelativeDocumentMoniker": "parkingsito\\Views\\Parqueo\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\Parqueo\\Delete.cshtml",
+              "RelativeToolTip": "parkingsito\\Views\\Parqueo\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-25T18:31:08.799Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\Parqueo\\Create.cshtml",
+              "RelativeDocumentMoniker": "parkingsito\\Views\\Parqueo\\Create.cshtml",
+              "ToolTip": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Views\\Parqueo\\Create.cshtml",
+              "RelativeToolTip": "parkingsito\\Views\\Parqueo\\Create.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAAAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-25T18:29:02.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "VehiculoController.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Controllers\\VehiculoController.cs",
+              "RelativeDocumentMoniker": "parkingsito\\Controllers\\VehiculoController.cs",
+              "ToolTip": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Controllers\\VehiculoController.cs",
+              "RelativeToolTip": "parkingsito\\Controllers\\VehiculoController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAqwAsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T18:21:52.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "parkingsito\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Controllers\\UserController.cs",
+              "RelativeToolTip": "parkingsito\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T18:18:40.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "TarifarioController.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Controllers\\TarifarioController.cs",
+              "RelativeDocumentMoniker": "parkingsito\\Controllers\\TarifarioController.cs",
+              "ToolTip": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Controllers\\TarifarioController.cs",
+              "RelativeToolTip": "parkingsito\\Controllers\\TarifarioController.cs",
+              "ViewState": "AgIAAJMAAAAAAAAAAAAkwIMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T18:16:06.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ReservasController.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Controllers\\ReservasController.cs",
+              "RelativeDocumentMoniker": "parkingsito\\Controllers\\ReservasController.cs",
+              "ToolTip": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Controllers\\ReservasController.cs",
+              "RelativeToolTip": "parkingsito\\Controllers\\ReservasController.cs",
+              "ViewState": "AgIAAJ0AAAAAAAAAAAAYwJIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T18:13:54.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Tarifario.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Models\\Tarifario.cs",
+              "RelativeDocumentMoniker": "parkingsito\\Models\\Tarifario.cs",
+              "ToolTip": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Models\\Tarifario.cs",
+              "RelativeToolTip": "parkingsito\\Models\\Tarifario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T18:01:26.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Models\\User.cs",
+              "RelativeDocumentMoniker": "parkingsito\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Models\\User.cs",
+              "RelativeToolTip": "parkingsito\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T17:59:26.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Vehiculo.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Models\\Vehiculo.cs",
+              "RelativeDocumentMoniker": "parkingsito\\Models\\Vehiculo.cs",
+              "ToolTip": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\Models\\Vehiculo.cs",
+              "RelativeToolTip": "parkingsito\\Models\\Vehiculo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T17:56:17.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\appsettings.json",
+              "RelativeDocumentMoniker": "parkingsito\\appsettings.json",
+              "ToolTip": "C:\\Users\\acer\\source\\repos\\parkingsito\\parkingsito\\appsettings.json",
+              "RelativeToolTip": "parkingsito\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-25T16:39:27.278Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
